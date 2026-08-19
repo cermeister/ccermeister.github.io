@@ -85,9 +85,9 @@ const portfolioData = {
       }
     ],
     skills: [
-      { name: "Microsoft Office", percentage: 95 },
+      { name: "Microsoft Office", percentage: 99 },
       { name: "Video Editing", percentage: 90 },
-      { name: "Photoshop", percentage: 88 },
+      { name: "Photoshop", percentage: 90 },
       { name: "Illustrator", percentage: 85 },
       { name: "Digital Tools", percentage: 80 }
     ]
