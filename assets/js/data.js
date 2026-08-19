@@ -80,7 +80,7 @@ const portfolioData = {
       },
       {
         title: "Registration Officer",
-        period: "2019 — 2022",
+        period: "2018 — 2022",
         description: "Boy Scouts of the Philippines (Agusan Council) - Dedicated to processing memberships efficiently while upholding the values of scouting, guiding and inspiring young adults."
       }
     ],
@@ -98,7 +98,7 @@ const portfolioData = {
       {
         title: "Video Cover for Video Quiz",
         category: "Creative Design",
-        image: "assets/images/project-1.jpg",
+        image: "D:\Project Folder\Test Project\cermeister.github.io\assets\images\project-1.jpg",
         link: "#"
       },
       {
